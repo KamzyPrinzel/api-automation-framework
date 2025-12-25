@@ -11,7 +11,7 @@ assertions, and reporting. It is designed to run both locally and in CI pipeline
 ---
 
 # Tech Stack
-- Python 3.10+
+- Python 3.13
 - Requests
 - PyTest
 - Allure Reports
@@ -42,7 +42,7 @@ This framework tests multiple real-world APIs:
 
 ---
 
-#Test Coverage
+# Test Coverage
 - GET requests (data retrieval)
 - POST requests (data creation)
 - PUT requests (data updates)
