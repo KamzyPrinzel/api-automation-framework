@@ -1,10 +1,10 @@
 import allure
-from services.store_services import StoreServices
+from services.store_service import StoreService
 
 @allure.feature("Store API")
 @allure.story("All Products")
 def test_get_all_products():
-    service = StoreServices()
+    service = StoreService()
     response = service.get_all_products()
 
     assert response.status_code == 200
@@ -12,8 +12,8 @@ def test_get_all_products():
 
 @allure.story("Single Product")
 def test_single_product():
-    service = StoreServices()
-    response = service.get_single_products()
+    service = StoreService()
+    response = service.get_single_products(1)
 
     assert response.status_code == 200
     assert response.json()["id"] == 1

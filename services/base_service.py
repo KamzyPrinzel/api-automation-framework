@@ -1,6 +1,6 @@
 import requests
 
-class BaseServices:
+class BaseService:
     def get(self, url, headers = None):
         return requests.get(url, headers = headers)
     

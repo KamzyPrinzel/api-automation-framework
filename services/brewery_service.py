@@ -1,7 +1,7 @@
-from services.base_services import BaseServices
+from services.base_service import BaseService
 from utils.config import Config
 
-class BreweryServices(BaseServices):
+class BreweryService(BaseService):
 
     def get_breweries(self):
         return self.get(Config.brewery_base_url)

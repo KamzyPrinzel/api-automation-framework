@@ -1,5 +1,5 @@
 import allure
-from services.posts_services import PostService
+from services.posts_service import PostService
 
 @allure.feature("Posts API")
 @allure.story("Post Management")

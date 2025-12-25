@@ -1,7 +1,7 @@
-from services.base_services import BaseServices
+from services.base_service import BaseService
 from utils.config import Config
 
-class StoreServices(BaseServices):
+class StoreService(BaseService):
 
     def get_all_products(self):
         return self.get(f"{Config.store_base_url}/products")

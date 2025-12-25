@@ -1,13 +1,13 @@
-from .base_services import BaseService
-from .reqres_services import ReqResService
-from .posts_services import PostsService
-from .store_services import StoreService
-from .brewery_services import BreweryService
+from .base_service import BaseService
+from .reqres_service import ReqResService
+from .posts_service import PostService
+from .store_service import StoreService
+from .brewery_service import BreweryService
 
 __all__ = [
     "BaseService",
     "ReqResService",
-    "PostsService",
+    "PostService",
     "StoreService",
     "BreweryService"
 ]
